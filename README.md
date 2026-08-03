@@ -1,5 +1,5 @@
 
-### Olá! Eu sou o Erik e estou começando por aqui :) 🪙
+###  :) 🪙
 
 ![Erik Dias  GitHub stats](https://github-readme-stats.vercel.app/api?username=ErikDiasS&show_icons=true&theme=onedark)
 
