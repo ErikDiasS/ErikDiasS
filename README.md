@@ -7,7 +7,7 @@
 
 🚀 Transformando ideias em soluções através da tecnologia.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ErikDias06-181717?style=for-the-badge&logo=github)](https://github.com/ErikDias06)
+[![GitHub](https://img.shields.io/badge/GitHub-ErikDias06-181717?style=for-the-badge&logo=github)](https://github.com/ErikDiasS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/erik-dias-de-souza/)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erikdiasbardock@gmail.com)
 
