@@ -31,20 +31,11 @@ Tenho interesse especial em desenvolvimento backend com Python, criação de apl
 
 ## 🛠️ Tecnologias e ferramentas
 
+
+<h2 align="center">TECH STACK & LATEST BLOGS</h2>
+
 <div align="center">
-
-### Linguagens
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
-
-### Banco de dados e Backend
-
-<img src="https://skillicons.dev/icons?i=supabase,postgres,git,github" />
-
-### Ferramentas e plataformas
-
-<img src="https://skillicons.dev/icons?i=vscode,linux,aws,netlify" />
-
+  <img src="./tech-stack-animation.gif" width="100%" />
 </div>
 
 ---
@@ -109,8 +100,3 @@ Estou sempre aberto a aprender, compartilhar conhecimento e colaborar em novos p
 </div>
 
 
-<h2 align="center">TECH STACK & LATEST BLOGS</h2>
-
-<div align="center">
-  <img src="./tech-stack-animation.gif" width="100%" />
-</div>
