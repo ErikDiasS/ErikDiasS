@@ -107,3 +107,10 @@ Estou sempre aberto a aprender, compartilhar conhecimento e colaborar em novos p
 ### "A melhor maneira de prever o futuro é construí-lo."
 
 </div>
+
+
+<h2 align="center">TECH STACK & LATEST BLOGS</h2>
+
+<div align="center">
+  <img src="./tech-stack-animation.gif" width="100%" />
+</div>
