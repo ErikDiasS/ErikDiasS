@@ -1,9 +1,9 @@
  
 <div align="center">
 
-# 👨‍💻 ERIK DIAS
+# 👨‍💻 Erik Dias
 
-### Desenvolvedor Python | Desenvolvimento Web
+### Aprendiz Aprendendo | :)
 
 🚀 Transformando ideias em soluções através da tecnologia.
 
@@ -60,7 +60,12 @@ Aplicação desenvolvida para gerenciamento de treinos e acompanhamento fitness.
 - Banco de dados integrado.
 - Acompanhamento de atividades e treinos.
 
-**Tecnologias:** Supabase, JavaScript e desenvolvimento Web.
+**Tecnologias:** JavaScript é a principal. Toda a lógica do app está nela.
+HTML monta a estrutura da página.
+CSS cuida do visual.
+SQL (Postgres) fica com banco do Supabase.
+TypeScript  na função de notificações ( que roda no Supabase.)
+JSON guarda dados, como o manifest do app e as fichas e exercícios dentro do banco.
 
 ---
 
