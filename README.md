@@ -69,29 +69,6 @@ JSON guarda dados, como o manifest do app e as fichas e exercícios dentro do ba
 
 ---
 
-### 💻 Fundamentos JavaScript
-
-Repositório com exercícios, projetos e anotações desenvolvidos durante minha jornada de aprendizado.
-
-[🔗 Acessar repositório](https://github.com/ErikDias06/Fundamentos-js)
-
-### 🔧 Fundamentos Git e GitHub
-
-Prática dos principais conceitos de versionamento, comandos Git e gerenciamento de repositórios.
-
-[🔗 Acessar repositório](https://github.com/ErikDias06/Fundamentos-git-e-github)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=ErikDias06&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErikDias06&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
